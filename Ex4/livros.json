@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "titulo": "Jogos vorazes",
+        "autor": "Suzane Collins",
+        "ano": 1980
+    },
+    {
+        "id": 2,
+        "titulo": "Diário de um Banana",
+        "autor": "Jeff Kinney",
+        "ano": 2000
+    },
+    {
+        "id": 3,
+        "titulo": "Crepúsculo",
+        "autor": "Stephenie Meyer",
+        "ano": 2001
+    },
+    {
+        "id": 4,
+        "titulo": "Harry Poter",
+        "autor": "J.K Rowling",
+        "ano": 1999
+    },
+    {
+        "id": 5,
+        "titulo": "O Pequeno Princípe",
+        "autor": "Antoine de Saint-Exupéry",
+        "ano": 1953
+    }
+]
